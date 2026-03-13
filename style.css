@@ -1,0 +1,15 @@
+:root {
+    --birdColor: Grey;
+    --pipeColor: Green;
+    --scoreColor: white;
+    --scoreFont: 30px Arial;
+}
+    #game {
+    background-color: black;
+    display: block;
+    margin: 0 auto;
+  }
+
+h1 {
+    font-family: Arial, Helvetica, sans-serif;
+}
